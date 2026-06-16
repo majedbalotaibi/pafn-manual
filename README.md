@@ -1,2 +1,2 @@
 # pafn-manual
-pafn-manua
+pafn-manual
